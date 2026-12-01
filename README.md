@@ -5,4 +5,4 @@ University of Colorado CASA - Telerobotics Student Assistant
 grant.riddle@colorado.edu
 
 ## Resume
-(My updated resume can be found here)[https://github.com/grantiddler/portfolio/blob/main/2025%20Grant%20Riddle%20Resume-1.pdf]
+(My updated resume can be found here[https://github.com/grantiddler/portfolio/blob/main/2025%20Grant%20Riddle%20Resume-1.pdf])
